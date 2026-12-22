@@ -1,18 +1,18 @@
 {
   "username": "Alameen1433",
   "name": "AL AMEEN",
-  "role": "Software. Systems. Curiosity.",
-  "location": "Thiruvananthapuram, India",
+  "role": "Software Engineer @ Xenora Solutions | Software Development, Systems Design",
+  "location": "Thiruvananthapuram, Keralam",
   "photo": {
     "file": "avatar.png",
     "crop": { "x": 288, "y": 88, "size": 660 }
   },
   "about": [
-    { "message": "Building software at Xenora Solutions", "date": "today" },
-    { "message": "Learning async Rust by building terminal apps", "date": "Jan 2026" },
-    { "message": "Built SceneStack, a full-stack movie and TV tracker", "date": "Nov 2025" },
-    { "message": "Exploring the magic of JavaScript as a CS student", "date": "Feb 2023" },
-    { "message": "Joined GitHub", "date": "Aug 2020" }
+    { "message": "turn client ideas into working software", "date": "today" },
+    { "message": "rewrite it in Rust", "date": "Jan 2026" },
+    { "message": "stop losing track of what I'm watching", "date": "Nov 2025" },
+    { "message": "fix one bug, meet three more", "date": "Feb 2023" },
+    { "message": "Initial Commit", "date": "Aug 2020" }
   ],
   "stack": [
     { "name": "TypeScript", "icon": "typescript" },
