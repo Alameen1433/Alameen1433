@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-<picture><source media="(max-width: 767px) and (prefers-color-scheme:dark)" srcset="profile/cards/stats-dark.svg" width="100%"><source media="(max-width: 767px)" srcset="profile/cards/stats-light.svg" width="100%"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: 133 commits, 12 PRs, 12 issues, 45 stars, 66 repos."></picture>
+<picture><source media="(max-width: 767px) and (prefers-color-scheme:dark)" srcset="profile/cards/stats-dark.svg" width="100%"><source media="(max-width: 767px)" srcset="profile/cards/stats-light.svg" width="100%"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: 134 commits, 12 PRs, 12 issues, 46 stars, 66 repos."></picture>
 <picture><source media="(max-width: 767px) and (prefers-color-scheme:dark)" srcset="profile/cards/languages-dark.svg" width="100%"><source media="(max-width: 767px)" srcset="profile/cards/languages-light.svg" width="100%"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: TypeScript 49%, Rust 30%, JavaScript 20%, CSS 1%."></picture>
 </p>
 
 <p align="center">
-<picture><source media="(max-width: 767px) and (prefers-color-scheme:dark)" srcset="profile/cards/streak-phone-dark.svg" width="100%"><source media="(max-width: 767px)" srcset="profile/cards/streak-phone-light.svg" width="100%"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Past year: 1,772 contributions. Current streak: 2 days. Longest streak: 17 days."></picture>
+<picture><source media="(max-width: 767px) and (prefers-color-scheme:dark)" srcset="profile/cards/streak-phone-dark.svg" width="100%"><source media="(max-width: 767px)" srcset="profile/cards/streak-phone-light.svg" width="100%"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Past year: 1,773 contributions. Current streak: 2 days. Longest streak: 17 days."></picture>
 </p>
 
 <p align="center">
@@ -26,8 +26,8 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/Alameen1433/SceneStack"><picture><source media="(max-width: 767px) and (prefers-color-scheme:dark)" srcset="profile/cards/project-1-dark.svg" width="100%"><source media="(max-width: 767px)" srcset="profile/cards/project-1-light.svg" width="100%"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img src="profile/cards/project-1-light.svg" width="49%" alt="SceneStack: A minimal self-hosted canary token server Rust, react, mongodb, redis."></picture></a>
-<a href="https://github.com/Alameen1433/Canary-lite"><picture><source media="(max-width: 767px) and (prefers-color-scheme:dark)" srcset="profile/cards/project-2-dark.svg" width="100%"><source media="(max-width: 767px)" srcset="profile/cards/project-2-light.svg" width="100%"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img src="profile/cards/project-2-light.svg" width="49%" alt="Canary-lite: Movie and TV tracker with episode-level progress, stats and real-time sync. TypeScript, rust, axum, tokio."></picture></a>
+<a href="https://github.com/Alameen1433/SceneStack"><picture><source media="(max-width: 767px) and (prefers-color-scheme:dark)" srcset="profile/cards/project-1-dark.svg" width="100%"><source media="(max-width: 767px)" srcset="profile/cards/project-1-light.svg" width="100%"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img src="profile/cards/project-1-light.svg" width="49%" alt="SceneStack: Movie and TV tracker with episode-level progress, stats and real-time sync. Typescript, react, mongodb, redis."></picture></a>
+<a href="https://github.com/Alameen1433/Canary-lite"><picture><source media="(max-width: 767px) and (prefers-color-scheme:dark)" srcset="profile/cards/project-2-dark.svg" width="100%"><source media="(max-width: 767px)" srcset="profile/cards/project-2-light.svg" width="100%"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img src="profile/cards/project-2-light.svg" width="49%" alt="Canary-lite: A minimal self-hosted canary token server Rust, axum, tokio, sqlite, sqlx."></picture></a>
 </p>
 
 <p align="center">
