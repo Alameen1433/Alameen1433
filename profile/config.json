@@ -36,18 +36,18 @@
     {
       "name": "SceneStack",
       "url": "https://github.com/Alameen1433/SceneStack",
-      "description": "A minimal self-hosted canary token server",
-      "language": "Rust",
+      "description": "Movie and TV tracker with episode-level progress, stats and real-time sync.",
+      "language": "Typescript",
       "languageColor": "#3178C6",
       "tags": ["react", "mongodb", "redis"]
     },
         {
       "name": "Canary-lite",
       "url": "https://github.com/Alameen1433/Canary-lite",
-      "description": "Movie and TV tracker with episode-level progress, stats and real-time sync.",
-      "language": "TypeScript",
+      "description": "A minimal self-hosted canary token server",
+      "language": "Rust",
       "languageColor": "#3178C6",
-      "tags": ["rust", "axum", "tokio"]
+      "tags": ["axum", "tokio", "sqlite", "sqlx"]
     },
     {
       "name": "oxidlp",
