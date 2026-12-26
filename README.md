@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(max-width: 767px) and (prefers-color-scheme:dark)" srcset="profile/cards/stats-dark.svg" width="100%"><source media="(max-width: 767px)" srcset="profile/cards/stats-light.svg" width="100%"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: 136 commits, 12 PRs, 12 issues, 74 stars, 66 repos."></picture>
+<picture><source media="(max-width: 767px) and (prefers-color-scheme:dark)" srcset="profile/cards/stats-dark.svg" width="100%"><source media="(max-width: 767px)" srcset="profile/cards/stats-light.svg" width="100%"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: 136 commits, 12 PRs, 12 issues, 78 stars, 66 repos."></picture>
 <picture><source media="(max-width: 767px) and (prefers-color-scheme:dark)" srcset="profile/cards/languages-dark.svg" width="100%"><source media="(max-width: 767px)" srcset="profile/cards/languages-light.svg" width="100%"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: TypeScript 49%, Rust 30%, JavaScript 20%, CSS 1%."></picture>
 </p>
 
