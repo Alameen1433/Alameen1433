@@ -1,7 +1,7 @@
 {
   "username": "Alameen1433",
   "name": "AL AMEEN",
-  "role": "Software Engineer @ Xenora Solutions | Software Development, Systems Design",
+  "role": "Software Development, Systems Design",
   "location": "Thiruvananthapuram, Keralam",
   "photo": {
     "file": "avatar.png",
@@ -46,8 +46,16 @@
       "url": "https://github.com/Alameen1433/Canary-lite",
       "description": "A minimal self-hosted canary token server",
       "language": "Rust",
-      "languageColor": "#3178C6",
+      "languageColor": "#DEA584",
       "tags": ["axum", "tokio", "sqlite", "sqlx"]
+    },
+    {
+      "name": "Streamtote",
+      "url": "https://github.com/Alameen1433/streamtote",
+      "description": "A browser extension to detect, watch and download web video on Chromium, Firefox and Firefox for Android",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+       "tags": ["webextension", "manifest-v3", "hls", "dash"]
     },
     {
       "name": "oxidlp",
