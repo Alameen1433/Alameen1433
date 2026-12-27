@@ -41,7 +41,7 @@
       "languageColor": "#3178C6",
       "tags": ["react", "mongodb", "redis"]
     },
-        {
+    {
       "name": "Canary-lite",
       "url": "https://github.com/Alameen1433/Canary-lite",
       "description": "A minimal self-hosted canary token server",
@@ -55,7 +55,7 @@
       "description": "A browser extension to detect, watch and download web video on Chromium, Firefox and Firefox for Android",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-       "tags": ["webextension", "manifest-v3", "hls", "dash"]
+      "tags": ["webextension", "manifest-v3", "hls", "dash"]
     },
     {
       "name": "oxidlp",
