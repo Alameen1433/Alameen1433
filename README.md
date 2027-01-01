@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-<picture><source media="(max-width: 767px) and (prefers-color-scheme:dark)" srcset="profile/cards/stats-dark.svg" width="100%"><source media="(max-width: 767px)" srcset="profile/cards/stats-light.svg" width="100%"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: 177 commits, 12 PRs, 12 issues, 117 stars, 68 repos."></picture>
-<picture><source media="(max-width: 767px) and (prefers-color-scheme:dark)" srcset="profile/cards/languages-dark.svg" width="100%"><source media="(max-width: 767px)" srcset="profile/cards/languages-light.svg" width="100%"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: TypeScript 39%, JavaScript 34%, Rust 23%, CSS 2%, HTML 1%, Other 1%."></picture>
+<picture><source media="(max-width: 767px) and (prefers-color-scheme:dark)" srcset="profile/cards/stats-dark.svg" width="100%"><source media="(max-width: 767px)" srcset="profile/cards/stats-light.svg" width="100%"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: 180 commits, 13 PRs, 12 issues, 119 stars, 69 repos."></picture>
+<picture><source media="(max-width: 767px) and (prefers-color-scheme:dark)" srcset="profile/cards/languages-dark.svg" width="100%"><source media="(max-width: 767px)" srcset="profile/cards/languages-light.svg" width="100%"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: TypeScript 38%, JavaScript 34%, Rust 24%, CSS 2%, HTML 1%, Other 1%."></picture>
 </p>
 
 <p align="center">
-<picture><source media="(max-width: 767px) and (prefers-color-scheme:dark)" srcset="profile/cards/streak-phone-dark.svg" width="100%"><source media="(max-width: 767px)" srcset="profile/cards/streak-phone-light.svg" width="100%"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Past year: 1,870 contributions. Current streak: 1 days. Longest streak: 17 days."></picture>
+<picture><source media="(max-width: 767px) and (prefers-color-scheme:dark)" srcset="profile/cards/streak-phone-dark.svg" width="100%"><source media="(max-width: 767px)" srcset="profile/cards/streak-phone-light.svg" width="100%"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Past year: 1,880 contributions. Current streak: 1 days. Longest streak: 17 days."></picture>
 </p>
 
 <p align="center">
